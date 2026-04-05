@@ -1,0 +1,30 @@
+[submodule "CSIT_DBMS"]
+	path = CSIT_DBMS
+	url = https://github.com/Alucard-Storm/CSIT_DBMS
+[submodule "CSIT_DotNet"]
+	path = CSIT_DotNet
+	url = https://github.com/Alucard-Storm/CSIT_DotNet
+[submodule "CSIT_Python"]
+	path = CSIT_Python
+	url = https://github.com/Alucard-Storm/CSIT_Python
+[submodule "CSIT_Software-Engineering"]
+	path = CSIT_Software-Engineering
+	url = https://github.com/Alucard-Storm/CSIT_Software-Engineering
+[submodule "CSIT_Android"]
+	path = CSIT_Android
+	url = https://github.com/Alucard-Storm/CSIT_Android
+[submodule "CSIT_COA"]
+	path = CSIT_COA
+	url = https://github.com/Alucard-Storm/CSIT_COA
+[submodule "CSIT_JAVA"]
+	path = CSIT_JAVA
+	url = https://github.com/Alucard-Storm/CSIT_JAVA
+[submodule "CSIT_Linux"]
+	path = CSIT_Linux
+	url = https://github.com/Alucard-Storm/CSIT_Linux
+[submodule "CSIT_OOPM"]
+	path = CSIT_OOPM
+	url = https://github.com/Alucard-Storm/CSIT_OOPM
+[submodule "CSIT_DSA"]
+	path = CSIT_DSA
+	url = https://github.com/Alucard-Storm/CSIT_DSA
